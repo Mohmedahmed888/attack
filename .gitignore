@@ -1,0 +1,14 @@
+login.env
+*.env
+!login.env.example
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+probe_report.json
+*.log
+.idea/
+.vscode/
+*.swp
+.DS_Store
